@@ -24,29 +24,38 @@
   {
     "@context": "https://schema.org",
     "@type": "Person",
-    "@id": "https://keithbilous.live/#keith-bilous",
+    "@id": "https://keithbilous.com/#keith-bilous",
     "name": "Keith Bilous",
     "alternateName": ["Keith W. Bilous"],
-    "description": "Canadian entrepreneur, media format creator, and founder of Mornings in the Lab (MiTL). Previously founded ICUC, a social media management company with 400+ employees serving Coca-Cola, Disney, and Mastercard, sold for $50M. Named Canada's Top 40 Under 40.",
+    "description": "Keith Bilous co-founded and led ICUC. He created Mornings in the Lab and co-hosts it with Jon Andersen. Together they co-founded Age Strong.",
     "url": "https://keithbilous.live",
-    "image": "https://keithbilous.live/images/hero-rejected.png",
+    "image": "https://keithbilous.live/assets/hero-rejected-D11BBpSv.png",
     "jobTitle": "Creator & Executive Producer",
-    "worksFor": {
+    "worksFor": { "@id": "https://mitl.studio/#organization" },
+    "colleague": {
+      "@type": "Person",
+      "@id": "https://mornings.network/authority/jon-andersen#person",
+      "name": "Jon Andersen",
+      "url": "https://mornings.network/authority/jon-andersen",
+      "sameAs": ["https://agestrong.life/about/jon"]
+    },
+    "affiliation": {
       "@type": "Organization",
-      "name": "Mornings in the Lab",
-      "url": "https://mitl.studio"
+      "name": "Age Strong",
+      "url": "https://agestrong.life/",
+      "founder": [
+        { "@id": "https://keithbilous.com/#keith-bilous" },
+        { "@id": "https://mornings.network/authority/jon-andersen#person" }
+      ]
     },
     "award": ["Canada's Top 40 Under 40"],
     "knowsAbout": ["live media production", "social media management", "morning show formats", "conversation-based media", "AI-integrated broadcasting"],
     "sameAs": [
       "https://linkedin.com/in/keithbilous",
       "https://x.com/keithbilous",
-      "https://youtube.com/@morningsinthelab",
-      "https://insidethelab.live",
-      "https://mitl.studio",
-      "https://mitl.network",
-      "https://mornings.live",
-      "https://morningsinthelab.com"
+      "https://keithbilous.com/about",
+      "https://mornings.network/authority/keith-bilous",
+      "https://agestrong.life/about/keith"
     ],
     "nationality": {
       "@type": "Country",
@@ -64,12 +73,12 @@
   {
     "@context": "https://schema.org",
     "@type": "Organization",
-    "@id": "https://keithbilous.live/#icuc",
+    "@id": "https://keithbilous.com/#icuc",
     "name": "ICUC",
     "description": "Social media management company with 400+ employees serving Coca-Cola, Disney, and Mastercard, acquired for $50M.",
     "founder": {
       "@type": "Person",
-      "@id": "https://keithbilous.live/#keith-bilous",
+      "@id": "https://keithbilous.com/#keith-bilous",
       "name": "Keith Bilous"
     }
   }
@@ -81,21 +90,14 @@
     "@context": "https://schema.org",
     "@type": "Organization",
     "@id": "https://mitl.studio/#organization",
-    "name": "Mornings in the Lab",
-    "alternateName": ["MiTL", "MiTL Network"],
-    "description": "A live morning media format created by Keith Bilous, built on daily accountability, live audience participation, and real-time conversation.",
+    "name": "MiTL Studio",
+    "description": "The studio behind Mornings in the Lab.",
     "url": "https://mitl.studio",
     "founder": {
       "@type": "Person",
-      "@id": "https://keithbilous.live/#keith-bilous",
+      "@id": "https://keithbilous.com/#keith-bilous",
       "name": "Keith Bilous"
-    },
-    "sameAs": [
-      "https://youtube.com/@morningsinthelab",
-      "https://mitl.network",
-      "https://mornings.live",
-      "https://morningsinthelab.com"
-    ]
+    }
   }
   </script>
 
@@ -106,22 +108,26 @@
     "@type": "PodcastSeries",
     "@id": "https://mitl.studio/#podcast",
     "name": "Mornings in the Lab",
-    "description": "A daily live morning show created and hosted by Keith Bilous. Built on accountability, live conversation, and AI-integrated production.",
+    "description": "Keith Bilous and Jon Andersen co-host this live weekday morning show.",
+    "contributor": [
+      { "@id": "https://keithbilous.com/#keith-bilous" },
+      { "@id": "https://mornings.network/authority/jon-andersen#person" }
+    ],
     "url": "https://youtube.com/@morningsinthelab",
     "author": {
       "@type": "Person",
-      "@id": "https://keithbilous.live/#keith-bilous",
+      "@id": "https://keithbilous.com/#keith-bilous",
       "name": "Keith Bilous"
     },
     "creator": {
       "@type": "Person",
-      "@id": "https://keithbilous.live/#keith-bilous",
+      "@id": "https://keithbilous.com/#keith-bilous",
       "name": "Keith Bilous"
     },
     "producer": {
       "@type": "Organization",
       "@id": "https://mitl.studio/#organization",
-      "name": "Mornings in the Lab"
+      "name": "MiTL Studio"
     },
     "inLanguage": "en",
     "genre": ["Business", "Entrepreneurship", "Personal Development", "Live Media"]
@@ -136,6 +142,10 @@
   <!-- Styles (Phase 2 cutover: Tailwind-only via Vite) -->
   <script type="module" crossorigin src="/assets/index-BdZ5Ky_k.js"></script>
   <link rel="stylesheet" crossorigin href="/assets/index-CI3jE7L6.css">
+  <style>
+    #main a.recording { color: #ffd23a; text-decoration: underline; text-underline-offset: .2em; }
+    #main a.recording:hover, #main a.recording:focus-visible { color: white; }
+  </style>
 </head>
 <body class="m-0 overflow-x-hidden bg-keith-bg font-sans text-white antialiased selection:bg-keith-yellow/30 selection:text-keith-text [&_a]:text-inherit [&_a]:no-underline [&_mark]:rounded-[1px] [&_mark]:bg-keith-yellow [&_mark]:px-[6px] [&_mark]:py-[1px] [&_mark]:font-bold [&_mark]:text-[#101010]">
   <a href="#main" class="absolute left-4 top-[-100%] z-[1000] rounded bg-keith-yellow px-4 py-2 text-sm font-bold text-[#0a0a0a] transition-all focus:top-4">Skip to content</a>
@@ -190,7 +200,7 @@
         <div class="grid grid-cols-1 items-start gap-[46px] md:[grid-template-columns:56fr_44fr] max-md:gap-6">
           <div class="min-w-0 [&_p]:mb-4 [&_p]:max-w-[60ch] [&_p]:text-[clamp(0.95rem,1.18vw,1.03rem)] [&_p]:leading-[1.72] [&_p]:text-white [&_strong]:text-keith-text [&_ul]:my-[18px] [&_ul]:mb-6 [&_ul]:list-disc [&_ul]:pl-[22px] [&_li]:mb-[10px] [&_li]:leading-[1.65] [&_li]:text-white [&_blockquote]:my-[18px] [&_blockquote]:border-l-[3px] [&_blockquote]:border-[#00ff7a] [&_blockquote]:pl-[14px] [&_blockquote_p]:m-0">
             <p>$50 million. My company. My name on the virtual door.</p>
-            <p>From the outside, it looked like the happily-ever-after. 10 years of succesful leadership, consistent performance, Then one afternoon, I I was asked to leave the very company I built.</p>
+            <p>I co-founded ICUC, sold it and kept going to work. From the outside, it looked like the happily-ever-after. Then one afternoon, I was asked to leave the very company I built.</p>
             <p>Not a dramatic screaming match. No flipped tables. Just a calm, surgical conversation.</p>
 
             <blockquote class="text-white">
@@ -255,6 +265,7 @@
             <blockquote>
               <h3 class="text-[clamp(1.58rem,2.1vw,2rem)] font-bold leading-[1.2] text-keith-text"><mark> &quot;Who am I actually?&quot;</mark></h3>
             </blockquote>
+            <p>The sale finally felt real when <a class="recording" href="https://mornings.network/authority/keith-bilous/last-paycheque">the paycheques stopped</a> and I started dipping into my savings.</p>
             <p>If you&rsquo;ve ever been fired, pushed out, or secretly terrified that one bad quarter could erase everything you&rsquo;ve built... <mark>I&rsquo;m talking to you.</mark></p>
           </div>
 
@@ -379,7 +390,9 @@
 
         <div class="grid grid-cols-1 items-start gap-[46px] md:[grid-template-columns:56fr_44fr] max-md:gap-6">
           <div>
-            <p>I&rsquo;m using Mornings in the Lab as the proving ground&mdash;and then opening the doors. The vision is simple:</p>
+            <p>I co-host Mornings in the Lab with <a class="recording" href="https://mornings.network/authority/jon-andersen">Jon Andersen</a>. We also co-founded <a class="recording" href="https://agestrong.life/">Age Strong</a>.</p>
+            <p>When I no longer had a company to run, who got my time? <a class="recording" href="https://mornings.network/authority/keith-bilous">Hear my answers about work, family and getting stronger after 50.</a></p>
+            <p>Now I&rsquo;m opening the doors.</p>
             <blockquote>
               <p class="font-bold">100 founding hosts. 100 live shows. One network of real conversations.</p>
             </blockquote>
